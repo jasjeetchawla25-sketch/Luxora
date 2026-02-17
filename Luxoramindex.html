@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxora | Intelligent Real Estate Systems</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #0b0b0f;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.8);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+nav h3 {
+    color: gold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero {
+    padding-top: 150px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+p {
+    max-width: 750px;
+    margin: 0 auto 20px auto;
+    opacity: 0.85;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    border: 2px solid gold;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: gold;
+    color: black;
+}
+
+.secondary {
+    border-color: white;
+}
+
+.divider {
+    height: 1px;
+    background: #222;
+    width: 80%;
+    margin: 60px auto;
+}
+
+.form-box {
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: none;
+}
+
+input[type="submit"] {
+    background: gold;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    padding: 40px;
+    background: #111;
+    font-size: 14px;
+    opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 32px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <h3>Luxora</h3>
+    <div>
+        <a href="#buyer">Buyers</a>
+        <a href="#agent">Agents</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Connecting Buyers and Agents Through Intelligent Systems</h1>
+    <p>
+        Luxora is a smart bridge between serious property buyers and real estate professionals — automating qualification while keeping the human connection at the center.
+    </p>
+    <a href="#buyer" class="btn">I'm Looking to Buy</a>
+    <a href="#agent" class="btn secondary">I'm a Real Estate Agent</a>
+</section>
+
+<div class="divider"></div>
+
+<section id="buyer">
+    <h2>Find Your Next Property, Smarter</h2>
+    <p>
+        Answer a few quick questions and get connected with a verified real estate agent ready to schedule your showing.
+    </p>
+
+    <div class="form-box">
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="text" placeholder="Budget Range">
+            <textarea placeholder="Property Preferences"></textarea>
+            <input type="submit" value="Submit Inquiry">
+        </form>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="agent">
+    <h2>Turn Property Inquiries Into Qualified Showings</h2>
+    <p>
+        Luxora responds instantly to property inquiries, qualifies serious buyers, and notifies you when a prospect is ready for a call.
+    </p>
+
+    <p>
+        Stop losing serious deals due to slow response times.
+    </p>
+
+    <div class="form-box">
+        <form>
+            <input type="text" placeholder="Agency / Name" required>
+            <input type="email" placeholder="Business Email" required>
+            <textarea placeholder="Tell us about your business"></textarea>
+            <input type="submit" value="Request Consultation">
+        </form>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="contact">
+    <h2>Contact Luxora</h2>
+    <p>
+        Have questions? Reach out and our team will respond shortly.
+    </p>
+
+    <div class="form-box">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message">
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 Luxora. Intelligent Systems for Modern Real Estate.
+</footer>
+
+</body>
+</html>
